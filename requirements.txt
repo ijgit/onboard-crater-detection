@@ -1,0 +1,21 @@
+# Python 3.10
+torch==2.9.0
+torchvision==0.24.0
+ultralytics @ git+https://github.com/ultralytics/ultralytics.git@c74507a434f8977d33652e40fbd751c34b1ab299
+opencv-python==4.12.0.88
+polars==1.35.1
+
+# data preparation
+numpy==2.2.6
+pandas==2.3.3
+rasterio==1.4.3
+pyproj==3.7.1
+pillow==12.0.0
+tqdm==4.67.1
+matplotlib==3.10.7
+ipykernel==7.0.1
+
+# also needed by the yolo-distiller fork (distillation/)
+scipy==1.15.3
+seaborn==0.13.2
+py-cpuinfo==9.0.0

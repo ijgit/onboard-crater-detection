@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Data: see "Data Preparation" in the README
+data/*.tif
+data/*.csv
+data/*.part
+data/dataset*/
+
+# Splits, results and weights
+train/datasets/
+train/runs/
+distillation/runs/
+distillation/yolo-distiller/
+*.pt
